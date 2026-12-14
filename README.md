@@ -1,4 +1,4 @@
-# WoW: Forever Addons (1.60.1)
+# Onary7-all-in-WoW-Forever-addon (1.60.1)
 
 Colección de addons en español (`esES`) desarrollados y optimizados para **World of Warcraft: Forever** (versión `1.60.1`, motor Midnight 12.0, `## Interface: 16001`).
 
